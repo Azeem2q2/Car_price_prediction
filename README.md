@@ -65,13 +65,21 @@ The dataset contains the following features:
 Feature	Description:
 
 Car_Name	    Name of the car
+
 Year	        Manufacturing year
+
 Present_        Price	Current ex-showroom price (in lakhs)
+
 Kms_Driven  	Kilometers driven
+
 Fuel_Type	    Petrol/Diesel/CNG
+
 Seller_Type	    Dealer/Individual
+
 Transmission	Manual/Automatic
+
 Owner	        Number of previous owners
+
 Selling_Price	Target variable
 
 ## Data Preprocessing
